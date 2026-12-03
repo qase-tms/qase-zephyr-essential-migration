@@ -1,0 +1,19 @@
+README.md
+  s_83b0b7955ffab2::t_1c34597f7942ce 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "30e8ebf36e889e0b37416fdc2f99efb8706cc53b",
+  "prompts": {},
+  "sessions": {
+    "s_83b0b7955ffab2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "add03a04-46d5-466a-85ce-5066aa3b2d1e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manju R <cskmnrpt@gmail.com>"
+    }
+  }
+}
