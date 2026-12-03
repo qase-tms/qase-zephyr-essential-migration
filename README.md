@@ -13,7 +13,7 @@ Reads Zephyr Essential over its REST API, optionally enriched by read-only Jira 
 ### Which Zephyr is this for?
 
 - **Zephyr Essential** (Jira Cloud app v10+). Its REST API (v2.9) lives at `https://prod-api.zephyr4jiracloud.com/v2` and is schema-compatible with Zephyr Scale Cloud v2: test cases, folders, cycles and executions are native Zephyr entities.
-- **Not** classic Zephyr Squad Cloud (v1 / ZAPI), where a test case is a Jira issue. Use `qase-zephyr-squad-migration`.
+- **Not** classic Zephyr Squad Cloud (v1 / ZAPI), where a test case is a Jira issue. No migration script covers it: export your test cases to XML and use Qase's in-app import, choosing Zephyr Squad/Scale as the source type.
 - **Not** Zephyr Scale. Use `qase-zephyr-scale-migration`.
 - **Not** Zephyr on Data Center or Server. Those expose a different, self-hosted ZAPI surface that no current script speaks.
 
